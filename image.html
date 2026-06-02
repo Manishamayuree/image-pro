@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Image Gallery</title>
+    <link rel="stylesheet" href="image1.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Creative Image Gallery</h1>
+
+    <div class="filter-buttons">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="nature">Nature</button>
+        <button data-filter="city">City</button>
+        <button data-filter="animals">Animals</button>
+    </div>
+
+    <div class="gallery">
+
+        <div class="gallery-item nature">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="">
+        </div>
+
+        <div class="gallery-item city">
+            <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785" alt="">
+        </div>
+
+        <div class="gallery-item animals">
+            <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a" alt="">
+        </div>
+
+        <div class="gallery-item nature">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e" alt="">
+        </div>
+
+        <div class="gallery-item city">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df" alt="">
+        </div>
+
+        <div class="gallery-item animals">
+            <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d" alt="">
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Lightbox -->
+
+<div class="lightbox">
+
+    <span class="close-btn">
+        <i class="fas fa-times"></i>
+    </span>
+
+    <button class="nav-btn prev">
+        <i class="fas fa-chevron-left"></i>
+    </button>
+
+    <img class="lightbox-img" src="" alt="">
+
+    <button class="nav-btn next">
+        <i class="fas fa-chevron-right"></i>
+    </button>
+
+    <div class="image-counter"></div>
+
+</div>
+
+<script src="image2.js"></script>
+
+</body>
+</html>
